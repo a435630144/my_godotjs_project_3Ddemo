@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://bv5an2ryoiwto"]
+
+[ext_resource type="Script" uid="uid://kxqbiv27fj1h" path="res://script/player.ts" id="1_hjaqi"]
+[ext_resource type="PackedScene" uid="uid://cy4sq1k4bb47y" path="res://resources/art/player.glb" id="1_xo3ru"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_hjaqi"]
+radius = 0.8
+
+[node name="Player" type="CharacterBody3D"]
+script = ExtResource("1_hjaqi")
+
+[node name="Pivot" type="Node3D" parent="."]
+
+[node name="Character" parent="Pivot" instance=ExtResource("1_xo3ru")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("SphereShape3D_hjaqi")
