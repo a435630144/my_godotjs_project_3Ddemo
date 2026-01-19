@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://caqhblxvox8sf"]
+
+[ext_resource type="AudioStream" uid="uid://b031ht0y7fitt" path="res://resources/art/House In a Forest Loop.ogg" id="1_73jlq"]
+
+[node name="MusicPlayer" type="AudioStreamPlayer"]
+stream = ExtResource("1_73jlq")
+autoplay = true

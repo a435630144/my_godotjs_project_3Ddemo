@@ -1,5 +1,0 @@
-declare module "godot" {
-    interface SceneNodes {
-        "resources/art/player.glb": { Sphere_001: MeshInstance3D<{}>; };
-    }
-}
