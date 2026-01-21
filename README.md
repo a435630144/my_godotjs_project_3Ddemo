@@ -1,6 +1,6 @@
 #  Godotjs 3D 游戏项目
 
-使用godotjs4.5和typescript，完成godot官网的3D游戏项目demo（原项目地址：https://docs.godotengine.org/en/stable/getting_started/first_3d_game/index.html）
+使用godotjs4.5和typescript，完成godot官网的3D游戏项目demo（原项目地址：https://docs.godotengine.org/en/stable/getting_started/first_3d_game/index.html ）
 
 ## 环境配置
 
