@@ -1,7 +1,7 @@
 import { Vector2, Vector3 } from "godot";
 
 /**
-     * 针对解决一些GDscript中可以用，但是JS/TS中无法使用的方法     
+     * 在GoDotjs中,Vector对象无法直接进行加减乘除运算（GDscript中可以）,为了方便使用，封装了一些方法
      * @function ADD_2d 2D向量加法
      * @function SUB_2d 2D向量减法
      * @function MUL_2d 2D向量乘法
